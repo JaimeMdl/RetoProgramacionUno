@@ -1,10 +1,10 @@
 package dominio;
 public class Videojuego {
-    private String titulo;
-    private String plataforma;
-    private int puntuacion;
-    private int horasJugadas;
-    
+    protected String titulo;
+    protected String plataforma;
+    protected int puntuacion;
+    protected int horasJugadas;
+    public Videojuego(){}
     public Videojuego(String titulo, String plataforma, int puntuacion, int horasJugadas) {
         this.titulo = titulo;
         this.plataforma = plataforma;

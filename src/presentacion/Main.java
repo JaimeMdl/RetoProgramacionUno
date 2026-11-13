@@ -1,6 +1,11 @@
 package presentacion;
 import dominio.Ludoteca;
 import dominio.Videojuego;
+import dominio.VideojuegoDeportivo;
+import dominio.VideojuegoEstrategia;
+import dominio.VideojuegoOnline;
+import dominio.VideojuegoRol;
+
 import java.util.ArrayList;
 
 public class Main {
@@ -30,5 +35,10 @@ System.out.println("Número de videojuegos: " + videojuegos.size());
     miLudoteca.buscarPorTitulo("Zelda");
     miLudoteca.buscarPorTitulo("FIFA");
     
+
+    VideojuegoDeportivo vdd = new VideojuegoDeportivo("NBA", "PS4", 3, 5, "Baloncesto");
+    VideojuegoEstrategia vee = new VideojuegoEstrategia("Risk", "Móvil", 99, 784, 3);
+    VideojuegoOnline voo = new VideojuegoOnline("Fortnite", "Nintendo", 67, 1000, 100);
+    VideojuegoRol vrr = new VideojuegoRol("Pokémon", "Nintendo", 50, 365, 5);
 
     }}
