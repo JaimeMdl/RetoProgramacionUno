@@ -1,4 +1,5 @@
 package dominio;
+import java.io.Serializable;
 public class Videojuego {
     protected String titulo;
     protected String plataforma;
@@ -67,6 +68,19 @@ public void setHorasJugadas(int horasJugadas) {
 @Override 
 public String toString(){
     return "Titulo: " + titulo + ", puntuacion: " + puntuacion + ", horas jugadas: " + horasJugadas + ", plataforma: " + plataforma;
+    
+}
+
+
+public class Videojuego implements Serializable {
+
+    private static final long serialVersionUID = 1L;
+
+    private String titulo;
+    private String genero;
+    private String plataforma;
+    private double puntuacion;
+
     
 }
 
